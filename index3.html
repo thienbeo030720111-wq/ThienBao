@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ng' Bthg - Ngọt | THIEN BAO</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="SPCK.css">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Font chữ -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="music-page">
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top py-3">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index1.html">
+                <i class="bi bi-vinyl-fill text-danger me-2"></i>
+                THIEN BAO
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="main.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#album">Album</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tracklist">Danh sách bài</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bang_xep_hang.html">Bảng xếp hạng</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- CHỌN ALBUM -->
+    <section class="py-4">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-end mb-3">
+                <div>
+                    <p class="text-danger small fw-bold text-uppercase mb-1">
+                        Khám phá thêm
+                    </p>
+                    <h2 class="h4 fw-bold">Chọn album để nghe</h2>
+                </div>
+
+                <span class="text-secondary small">
+                    Chuyển album hoặc khám phá trên Spotify
+                </span>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-6 col-md-4">
+                    <a href="index1.html" class="album-choice glass-card">
+                        <div class="album-choice-cover">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT-S34V3kI9NRJ89FkSE6fle-pQZ5wwOQdXDzEF0U9hw&amp;s=10"
+                                alt="Bìa album HVL của MCK">
+                        </div>
+                        <h3 class="h6 fw-bold">HVL</h3>
+                        <p class="text-secondary small">MCK</p>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <a href="index2.html" class="album-choice glass-card">
+                        <div class="album-choice-cover tertiary">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDNKOnkt5lUqRcqzT7TZH49ldHbdQqPe6_EKsWtbg2hw&amp;s=10"
+                                alt="Bìa album 99% của MCK">
+                        </div>
+                        <h3 class="h6 fw-bold">99%</h3>
+                        <p class="text-secondary small">MCK</p>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <a href="index3.html" class="album-choice glass-card">
+                        <div class="album-choice-cover secondary">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSCxuZZuORuAy0BfvHy5nY1kHMrLOVZYE-s01T_egd1Q&amp;s=10"
+                                alt="Bìa album Ng' Bthg của Ngọt">
+                        </div>
+                        <h3 class="h6 fw-bold">Ng' Bthg</h3>
+                        <p class="text-secondary small">Ngọt</p>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- GIỚI THIỆU ALBUM -->
+    <section id="album" class="py-5 my-md-3">
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-md-5 d-flex justify-content-center">
+                    <img class="album-art"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSCxuZZuORuAy0BfvHy5nY1kHMrLOVZYE-s01T_egd1Q&amp;s=10"
+                        alt="Bìa album Ng' Bthg của Ngọt">
+                </div>
+
+                <div class="col-md-7 text-center text-md-start">
+
+                    <span class="badge rounded-pill bg-danger bg-opacity-25 text-danger px-3 py-2 mb-3">
+                        ALBUM • NGỌT
+                    </span>
+
+                    <h1 class="display-3 fw-bold mb-3">Ng' Bthg</h1>
+
+                    <p class="lead text-secondary mb-4">
+                        Một hành trình âm nhạc ngọt ngào và hoài niệm,
+                        kết hợp indie pop, rock nhẹ nhàng và những câu chuyện
+                        tuổi trẻ rất gần gũi.
+                    </p>
+
+                    <a href="#tracklist" class="btn btn-accent">
+                        <i class="bi bi-play-fill"></i>
+                        Khám phá bài hát
+                    </a>
+
+                    <a href="https://open.spotify.com/search/Ngọt%20Ng%20Bthg"
+                        target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline-light rounded-pill px-4 py-2">
+
+                        <i class="bi bi-spotify"></i>
+                        Nghe trên Spotify
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- DANH SÁCH BÀI HÁT -->
+    <section id="tracklist" class="py-5">
+        <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+
+                    <h2 class="fw-bold mb-4 text-center">
+                        Một vài ca khúc của Ngọt
+                    </h2>
+
+                    <div class="glass-card p-3 p-md-4">
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>01</span>
+                                <div>
+                                    <h3 class="h6 track-title">Xin Cho Tôi</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/XinChoToi.mp3"
+                                data-title="Xin Cho Tôi" aria-label="Phát bài Xin Cho Tôi">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>02</span>
+                                <div>
+                                    <h3 class="h6 track-title">Cho</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/Cho.mp3"
+                                data-title="Cho" aria-label="Phát bài Cho">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>03</span>
+                                <div>
+                                    <h3 class="h6 track-title">Kho Báu</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/KhoBau.mp3"
+                                data-title="Kho Báu" aria-label="Phát bài Kho Báu">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>04</span>
+                                <div>
+                                    <h3 class="h6 track-title">Kẻ Thù</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/KeThu.mp3"
+                                data-title="Kẻ Thù" aria-label="Phát bài Kẻ Thù">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>05</span>
+                                <div>
+                                    <h3 class="h6 track-title">Bartender</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/Bartender.mp3"
+                                data-title="Bartender" aria-label="Phát bài Bartender">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>06</span>
+                                <div>
+                                    <h3 class="h6 track-title">Mèo Hoang</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/MeoHoang.mp3"
+                                data-title="Mèo Hoang" aria-label="Phát bài Mèo Hoang">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>07</span>
+                                <div>
+                                    <h3 class="h6 track-title">Một Ngày Không Mưa</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <button class="track-play" type="button"
+                                data-audio="tracks/MotNgayKhongMua.mp3"
+                                data-title="Một Ngày Không Mưa" aria-label="Phát bài Một Ngày Không Mưa">
+                                <i class="bi bi-play-circle fs-5" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center gap-3">
+                                <span>08</span>
+                                <div>
+                                    <h3 class="h6 track-title">Em Dạo Này</h3>
+                                    <small>Ngọt</small>
+                                </div>
+                            </div>
+                            <span class="text-secondary small">Chưa có file âm thanh</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TRÍCH DẪN -->
+    <section class="py-5">
+        <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+
+                    <div class="glass-card p-4 p-md-5">
+                        <i class="bi bi-quote fs-1 text-danger"></i>
+
+                        <p class="lyric-quote my-3">
+                            Cất điện thoại đi, đóng sách vở vào. Diss tao xem nào tao chả sợ quá?
+                        </p>
+
+                        <p class="text-secondary mb-0">— Trích từ <span class="text-white fw-semibold">Thắng </span>  —
+            </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CHÂN TRANG -->
+    <footer class="py-5 mt-4 border-top border-secondary border-opacity-25 text-center">
+
+        <div class="container">
+
+            <h2 class="h5 fw-bold mb-3">
+                Nghe album trọn vẹn trên
+            </h2>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+
+                <a href="https://open.spotify.com/search/Ngọt%20Ng%20Bthg"
+                    target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline-light rounded-pill px-4">
+                    <i class="bi bi-spotify text-success"></i>
+                    Spotify
+                </a>
+
+                <a href="https://music.apple.com/us/search?term=Ngọt%20Ng%20Bthg"
+                    target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline-light rounded-pill px-4">
+                    <i class="bi bi-apple"></i>
+                    Apple Music
+                </a>
+
+                <a href="https://www.youtube.com/results?search_query=Ngọt+Ng+Bthg+album"
+                    target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline-light rounded-pill px-4">
+                    <i class="bi bi-youtube text-danger"></i>
+                    YouTube
+                </a>
+
+            </div>
+
+            <a href="index1.html" class="link-light text-decoration-none">
+                <i class="bi bi-arrow-left"></i>
+                Quay lại trang chủ
+            </a>
+
+            <p class="text-secondary small mt-3">
+                © 2026 Landing Page Project.
+                Thiết kế phục vụ mục đích học tập. Thiên Bảo
+            </p>
+
+        </div>
+    </footer>
+
+
+    <div class="music-player" id="musicPlayer" hidden>
+        <audio id="sharedAudio" preload="metadata"></audio>
+        <div class="music-player-track">
+            <div class="music-player-cover" aria-hidden="true"><i class="bi bi-vinyl-fill"></i></div>
+            <div class="music-player-track-info">
+                <div class="music-player-title" id="playerTrackTitle">Chưa chọn bài</div>
+                <small class="text-secondary">Ngọt</small>
+                <small class="music-player-status" id="playerStatus" aria-live="polite"></small>
+            </div>
+        </div>
+        <div class="music-player-center">
+            <button class="player-toggle" id="playerToggle" type="button" aria-label="Phát">
+                <i class="bi bi-play-fill" aria-hidden="true"></i>
+            </button>
+            <div class="music-player-progress">
+                <span class="player-time" id="playerCurrentTime">0:00</span>
+                <input class="player-range" id="playerSeek" type="range" min="0" max="1000" value="0" step="1"
+                    aria-label="Thanh tiến trình">
+                <span class="player-time" id="playerDuration">0:00</span>
+            </div>
+        </div>
+        <div class="music-player-volume">
+            <i class="bi bi-volume-up-fill" id="playerVolumeIcon" aria-hidden="true"></i>
+            <input class="player-range" id="playerVolume" type="range" min="0" max="1" value="0.8" step="0.01"
+                aria-label="Âm lượng">
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById("sharedAudio");
+        const player = document.getElementById("musicPlayer");
+        const toggle = document.getElementById("playerToggle");
+        const title = document.getElementById("playerTrackTitle");
+        const status = document.getElementById("playerStatus");
+        const seek = document.getElementById("playerSeek");
+        const currentTime = document.getElementById("playerCurrentTime");
+        const duration = document.getElementById("playerDuration");
+        const volume = document.getElementById("playerVolume");
+        const volumeIcon = document.getElementById("playerVolumeIcon");
+        const tracks = document.querySelectorAll(".track-play");
+
+        function formatTime(time) {
+            if (!Number.isFinite(time)) return "0:00";
+            const min = Math.floor(time / 60);
+            const sec = Math.floor(time % 60).toString().padStart(2, "0");
+            return `${min}:${sec}`;
+        }
+
+        function updatePlayer() {
+            const playing = !audio.paused;
+            toggle.querySelector("i").className = `bi ${playing ? "bi-pause-fill" : "bi-play-fill"}`;
+            tracks.forEach(button => {
+                const isCurrent = button.dataset.audio === audio.dataset.currentTrack;
+                button.querySelector("i").className =
+                    `bi ${isCurrent && playing ? "bi-pause-circle" : "bi-play-circle"} fs-5`;
+            });
+        }
+
+        tracks.forEach(button => {
+            button.addEventListener("click", async () => {
+                const file = button.dataset.audio;
+                if (file === audio.dataset.currentTrack && !audio.paused) {
+                    audio.pause();
+                    return;
+                }
+
+                if (file !== audio.dataset.currentTrack) {
+                    const encodedPath = file.split("/").map(encodeURIComponent).join("/");
+                    audio.src = new URL(encodedPath, document.baseURI).href;
+                    audio.dataset.currentTrack = file;
+                    audio.load();
+                    player.hidden = false;
+                    document.body.classList.add("player-open");
+                    title.textContent = button.dataset.title;
+                    currentTime.textContent = "0:00";
+                    duration.textContent = "0:00";
+                    seek.value = "0";
+                    status.textContent = "";
+                }
+
+                try {
+                    await audio.play();
+                } catch (error) {
+                    status.textContent = `Không thể phát file âm thanh (${error.name}).`;
+                }
+            });
+        });
+
+        toggle.addEventListener("click", async () => {
+            if (!audio.src) return;
+            if (audio.paused) {
+                try {
+                    await audio.play();
+                    status.textContent = "";
+                } catch (error) {
+                    status.textContent = `Không thể phát file âm thanh (${error.name}).`;
+                }
+            } else {
+                audio.pause();
+            }
+        });
+
+        audio.addEventListener("play", updatePlayer);
+        audio.addEventListener("pause", updatePlayer);
+        audio.addEventListener("ended", updatePlayer);
+        audio.addEventListener("loadedmetadata", () => {
+            duration.textContent = formatTime(audio.duration);
+        });
+        audio.addEventListener("timeupdate", () => {
+            currentTime.textContent = formatTime(audio.currentTime);
+            if (audio.duration > 0) {
+                seek.value = String((audio.currentTime / audio.duration) * 1000);
+            }
+        });
+        seek.addEventListener("input", () => {
+            if (audio.duration > 0) {
+                audio.currentTime = (Number(seek.value) / 1000) * audio.duration;
+            }
+        });
+        volume.addEventListener("input", () => {
+            audio.volume = Number(volume.value);
+            volumeIcon.className =
+                `bi ${audio.volume === 0 ? "bi-volume-mute-fill" : "bi-volume-up-fill"}`;
+        });
+        audio.volume = Number(volume.value);
+    </script>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
